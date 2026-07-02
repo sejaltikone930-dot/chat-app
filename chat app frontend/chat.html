@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+
+        <h2 id="chatUser"></h2>
+
+        <button onclick="goBack()">
+            Back
+        </button>
+
+    </div>
+
+    <div id="messages"></div>
+
+    <div class="chat-input">
+
+        <input
+        type="text"
+        id="message"
+        placeholder="Type a message">
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="http://localhost:8000/socket.io/socket.io.js"></script>
+
+<script src="js/chat.js"></script>
+
+</body>
+</html>
